@@ -2,7 +2,8 @@
 
 A fully configurable contact system using mailto links. Offers a floating popup, embeddable forms, and styled buttons — with a built-in email client chooser for Gmail, Outlook, Yahoo, and more.
 
-<img width="1550" height="800" alt="image" src="https://github.com/user-attachments/assets/7d372809-b250-4fb9-a034-8c637552b8ee" />
+<img width="900" height="465" alt="image" src="https://github.com/user-attachments/assets/68a6a9d6-6459-41f5-97bf-0c383c5cc7a6" />
+
 
 ## Shortcode & Template Reference
 
